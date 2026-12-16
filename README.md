@@ -1,6 +1,6 @@
 # NHL 27 Updated Roster
 
-An unofficial custom roster for NHL 27, for the Faceoff PC emulator. Version **0.52 Beta**, current to **December 16, 2026**.
+An unofficial custom roster for NHL 27, for the Faceoff PC emulator. Version **0.53 Beta**, current to **December 16, 2026**.
 
 ## What's changed
 
@@ -8,6 +8,7 @@ An unofficial custom roster for NHL 27, for the Faceoff PC emulator. Version **0
 - **43 trades, 7 waiver claims and 18 signings** made since September 1.
 - **Overalls for about 500 NHL players** adjusted to their 2026-27 stats and team record.
 - **27 contract extensions** starting in 2027-28 that the base roster was missing, with trade clauses.
+- **Current contracts for 7 NHL players** the base roster left unsigned, such as Cutter Gauthier and Adam Fantilli.
 - No real players were deleted or replaced.
 
 ## You need
@@ -19,7 +20,7 @@ An unofficial custom roster for NHL 27, for the Faceoff PC emulator. Version **0
 
 1. **Close the game and Faceoff.**
 2. **Back up your own roster:** copy `_SaveData\PPSA34063\RosterCustom0` from your Faceoff folder to somewhere safe. This roster replaces it.
-3. Download `nhl27-updated-roster-0.52.zip` from [Releases](https://github.com/Friskky1/nhl27-updated-roster/releases) and extract it.
+3. Download `nhl27-updated-roster-0.53.zip` from [Releases](https://github.com/Friskky1/nhl27-updated-roster/releases) and extract it.
 4. Copy the `_SaveData` folder into your Faceoff folder (the one with `Faceoff.exe`) and choose to replace files if asked.
 5. Start the game and load the custom roster.
 6. Start a **new** franchise. Existing franchises keep their old rosters.
